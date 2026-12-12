@@ -22,17 +22,6 @@ body {
 .nav-left {
   display: flex;
   align-items: center;
-  gap: 60px;
-}
-
-.logo {
-  font-family: "Arial Black", Arial, sans-serif;
-  font-size: 30px;
-  font-weight: 900;
-  font-style: italic;
-  letter-spacing: 1px;
-  color: #111111;
-  text-decoration: none;
 }
 
 .menu {
