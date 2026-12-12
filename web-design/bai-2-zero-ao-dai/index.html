@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZÉ.R.O - Áo dài</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="nav-left">
+      <a href="#" class="logo">ZÉ.R.O</a>
+      <nav class="menu">
+        <a href="#" class="active">TRANG CHỦ</a>
+        <a href="#">DESIGN</a>
+        <a href="#">VÁY</a>
+        <a href="#">ÁO</a>
+        <a href="#">QUẦN</a>
+        <a href="#">ABOUT</a>
+      </nav>
+    </div>
+
+    <div class="nav-right">
+      <button type="button" id="account-btn" class="icon-btn" title="Tài khoản">👤</button>
+      <button type="button" id="cart-open-btn" class="icon-btn cart-icon" title="Giỏ hàng">
+        🛒
+        <span id="cart-count" class="cart-count">0</span>
+      </button>
+      <div class="search-box">
+        <input type="text" id="search-input" placeholder="Search..">
+        <span class="search-icon">🔍</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <h2 class="section-title">Sản phẩm bán chạy</h2>
+    <section id="product-list" class="product-grid"></section>
+    <p id="empty-msg" class="empty-msg">Không tìm thấy sản phẩm phù hợp.</p>
+  </main>
+
+  <!-- Khung giỏ hàng -->
+  <div id="cart-modal" class="cart-modal">
+    <div class="cart-box">
+      <div class="cart-header">
+        <h3>Giỏ hàng (<span id="modal-count">0</span>)</h3>
+        <button type="button" id="cart-close-btn" class="close-btn">&times;</button>
+      </div>
+
+      <div id="cart-items" class="cart-items"></div>
+
+      <div id="cart-footer" class="cart-footer">
+        <p class="cart-total">Tổng tiền: <strong id="cart-total">0đ</strong></p>
+        <button type="button" id="clear-cart-btn" class="clear-btn">Xóa giỏ hàng</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Thông báo -->
+  <div id="toast" class="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
